@@ -2,7 +2,11 @@
 
 CutFree is a free video editor for Windows x64. Arrange video, photos, text, and audio on a multitrack timeline, then export without a watermark. You can edit and record offline narration without an account.
 
-**[Download the latest Windows installer](https://github.com/gorokhovilka-hash/CutFree-Releases/releases/latest/download/CutFreeSetup.exe)** · [View releases](https://github.com/gorokhovilka-hash/CutFree-Releases/releases) · [Report an issue](https://github.com/gorokhovilka-hash/CutFree-Releases/issues)
+**[Download the latest Windows installer](https://github.com/gorokhovilka-hash/CutFree-Releases/releases/latest/download/CutFreeSetup.exe)** · [Update blog](https://github.com/gorokhovilka-hash/CutFree-Releases/releases) · [Report an issue](https://github.com/gorokhovilka-hash/CutFree-Releases/issues)
+
+## Follow CutFree updates
+
+Read the [update blog](https://github.com/gorokhovilka-hash/CutFree-Releases/releases) for new features, fixes and tips with each release. To get notified on GitHub, choose **Watch → Custom → Releases** on this repository. You can also [subscribe with a feed reader](https://github.com/gorokhovilka-hash/CutFree-Releases/releases.atom).
 
 ## What you can do
 
